@@ -1,0 +1,55 @@
+{"id": "q01", "question": "Which 5G service category is designed for remote surgery and factory automation?", "doc": "5g-nr", "section": "Usage scenarios"}
+{"id": "q02", "question": "How many devices per square kilometre should massive IoT in 5G support?", "doc": "5g-nr", "section": "Usage scenarios"}
+{"id": "q03", "question": "What is the difference between FR1 and FR2?", "doc": "5g-nr", "section": "Frequency ranges"}
+{"id": "q04", "question": "Why does NR use wider subcarrier spacing at higher frequencies?", "doc": "5g-nr", "section": "Flexible numerology"}
+{"id": "q05", "question": "How long is a slot when the subcarrier spacing is 30 kHz?", "doc": "5g-nr", "section": "Flexible numerology"}
+{"id": "q06", "question": "What does EN-DC mean and why did operators use it for the first 5G launches?", "doc": "5g-nr", "section": "Deployment options and core network"}
+{"id": "q07", "question": "How can one physical mobile network offer separate logical networks to different industries?", "doc": "5g-nr", "section": "Network slicing"}
+{"id": "q08", "question": "Why does the LTE uplink not use plain OFDMA?", "doc": "lte", "section": "Multiple access"}
+{"id": "q09", "question": "How many subcarriers make up a PRB and how long is a TTI?", "doc": "lte", "section": "Resource grid"}
+{"id": "q10", "question": "Which EPC node assigns the IP address to the phone?", "doc": "lte", "section": "Evolved Packet Core"}
+{"id": "q11", "question": "Is an RSRP of -115 dBm good coverage?", "doc": "lte", "section": "Signal quality measurements"}
+{"id": "q12", "question": "How does the base station decide which modulation order to use for a user?", "doc": "lte", "section": "Link adaptation and MIMO"}
+{"id": "q13", "question": "What happens to the contention window when an acknowledgement is not received?", "doc": "wifi", "section": "Medium access with CSMA/CA"}
+{"id": "q14", "question": "Two laptops cannot hear each other but both reach the access point and their frames collide. How is this solved?", "doc": "wifi", "section": "Hidden node problem"}
+{"id": "q15", "question": "Which Wi-Fi generation introduced Target Wake Time and 1024QAM?", "doc": "wifi", "section": "Generations of the standard"}
+{"id": "q16", "question": "How does Wi-Fi 6 serve many stations with small packets more efficiently?", "doc": "wifi", "section": "OFDMA in Wi-Fi 6"}
+{"id": "q17", "question": "Which channels should be used in 2.4 GHz to avoid overlap?", "doc": "wifi", "section": "Frequency bands and channel planning"}
+{"id": "q18", "question": "When is a channel frequency selective instead of flat?", "doc": "multipath-fading", "section": "Delay spread and coherence bandwidth"}
+{"id": "q19", "question": "How fast does the channel change for a user moving in a car?", "doc": "multipath-fading", "section": "Doppler spread and coherence time"}
+{"id": "q20", "question": "What does the K-factor represent?", "doc": "multipath-fading", "section": "Rayleigh and Rician distributions"}
+{"id": "q21", "question": "Which statistical distribution describes the envelope in an urban area without line of sight?", "doc": "multipath-fading", "section": "Rayleigh and Rician distributions"}
+{"id": "q22", "question": "Why does received power vary when the receiver moves only a few centimetres?", "doc": "multipath-fading", "section": "Origin of multipath"}
+{"id": "q23", "question": "What is the capacity of a BSC with crossover probability 0.5?", "doc": "channel-capacity", "section": "Binary symmetric channel"}
+{"id": "q24", "question": "Is it better to double the bandwidth or double the transmit power to increase capacity?", "doc": "channel-capacity", "section": "AWGN channel and the Shannon-Hartley formula"}
+{"id": "q25", "question": "What is the minimum Eb/N0 required for reliable communication?", "doc": "channel-capacity", "section": "Spectral efficiency and the Shannon limit"}
+{"id": "q26", "question": "What does the noisy-channel coding theorem guarantee?", "doc": "channel-capacity", "section": "Definition of capacity"}
+{"id": "q27", "question": "When is the entropy of a source maximum?", "doc": "channel-capacity", "section": "Entropy and mutual information"}
+{"id": "q28", "question": "How many errors can a code with minimum distance 5 correct?", "doc": "channel-coding", "section": "Minimum distance and error capability"}
+{"id": "q29", "question": "Why does the syndrome not depend on which codeword was sent?", "doc": "channel-coding", "section": "Syndrome decoding"}
+{"id": "q30", "question": "What error detection code does Ethernet use?", "doc": "channel-coding", "section": "Cyclic codes and CRC"}
+{"id": "q31", "question": "Which codes does 5G use for data and for control channels?", "doc": "channel-coding", "section": "Modern codes in mobile networks"}
+{"id": "q32", "question": "What is a systematic code?", "doc": "channel-coding", "section": "Linear block codes"}
+{"id": "q33", "question": "When is forward error correction preferable to retransmissions?", "doc": "arq-harq", "section": "FEC versus ARQ"}
+{"id": "q34", "question": "Why is stop-and-wait so inefficient over geostationary satellite links?", "doc": "arq-harq", "section": "Stop-and-wait"}
+{"id": "q35", "question": "What is the maximum window size for go-back-N with 3-bit sequence numbers?", "doc": "arq-harq", "section": "Go-back-N"}
+{"id": "q36", "question": "Which ARQ protocol only resends the frames that were actually corrupted?", "doc": "arq-harq", "section": "Selective repeat"}
+{"id": "q37", "question": "What is the difference between Chase combining and incremental redundancy?", "doc": "arq-harq", "section": "Hybrid ARQ"}
+{"id": "q38", "question": "What does a switch do with a packet that does not match any rule?", "doc": "sdn", "section": "OpenFlow and flow tables"}
+{"id": "q39", "question": "What is the main architectural idea behind SDN?", "doc": "sdn", "section": "Separation of control and data planes"}
+{"id": "q40", "question": "Name some open-source SDN controllers and their northbound interface.", "doc": "sdn", "section": "Controller architecture"}
+{"id": "q41", "question": "How can a company route VoIP over the best link and bulk traffic over cheap Internet links?", "doc": "sdn", "section": "SD-WAN"}
+{"id": "q42", "question": "How can two customers with the same private addressing share a provider network?", "doc": "mpls-vpn", "section": "BGP/MPLS Layer-3 VPN"}
+{"id": "q43", "question": "What is the role of route targets?", "doc": "mpls-vpn", "section": "BGP/MPLS Layer-3 VPN"}
+{"id": "q44", "question": "What is penultimate hop popping?", "doc": "mpls-vpn", "section": "Routers and label distribution"}
+{"id": "q45", "question": "How does VPLS avoid loops without spanning tree?", "doc": "mpls-vpn", "section": "VPLS and Layer-2 VPNs"}
+{"id": "q46", "question": "How many bits does an MPLS label have?", "doc": "mpls-vpn", "section": "Label switching"}
+{"id": "q47", "question": "Why does per-flow reservation not scale in the Internet core?", "doc": "qos", "section": "IntServ and DiffServ"}
+{"id": "q48", "question": "Which DSCP marking is used for voice traffic?", "doc": "qos", "section": "Per-hop behaviours"}
+{"id": "q49", "question": "What is the difference between dropping excess traffic and delaying it?", "doc": "qos", "section": "Policing and shaping"}
+{"id": "q50", "question": "How does WRED prevent TCP global synchronisation?", "doc": "qos", "section": "Queue scheduling and congestion avoidance"}
+{"id": "q51", "question": "Why would a broadcaster choose a short GOP?", "doc": "video-streaming", "section": "Frame types and GOP structure"}
+{"id": "q52", "question": "How much bit rate does HEVC save compared with H.264?", "doc": "video-streaming", "section": "Codec generations"}
+{"id": "q53", "question": "How does a DASH player decide which quality to download next?", "doc": "video-streaming", "section": "Adaptive bitrate streaming"}
+{"id": "q54", "question": "Which impairment annoys viewers the most during streaming?", "doc": "video-streaming", "section": "Quality of experience"}
+{"id": "q55", "question": "In which step of a video encoder is information actually lost?", "doc": "video-streaming", "section": "Principles of video compression"}

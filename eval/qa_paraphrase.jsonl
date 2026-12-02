@@ -1,0 +1,25 @@
+{"id": "p01", "question": "What kind of 5G service would a hospital need to operate a robot on a patient from another city?", "doc": "5g-nr", "section": "Usage scenarios"}
+{"id": "p02", "question": "Why do the very high 5G bands need antennas that point the signal at each user?", "doc": "5g-nr", "section": "Frequency ranges"}
+{"id": "p03", "question": "Can an operator give a car factory its own private virtual network on top of the public one?", "doc": "5g-nr", "section": "Network slicing"}
+{"id": "p04", "question": "Why is battery life on phones improved by the way 4G sends data from the handset?", "doc": "lte", "section": "Multiple access"}
+{"id": "p05", "question": "My phone shows poor 4G signal strength numbers, which indicator tells me about coverage?", "doc": "lte", "section": "Signal quality measurements"}
+{"id": "p06", "question": "Two computers far from each other keep interfering at the router. What handshake fixes it?", "doc": "wifi", "section": "Hidden node problem"}
+{"id": "p07", "question": "How does the newest home router technology split a channel among lots of gadgets at once?", "doc": "wifi", "section": "OFDMA in Wi-Fi 6"}
+{"id": "p08", "question": "How do wireless devices take turns to talk on the same channel without a central scheduler?", "doc": "wifi", "section": "Medium access with CSMA/CA"}
+{"id": "p09", "question": "How long does the radio channel stay the same for a passenger on a high-speed train?", "doc": "multipath-fading", "section": "Doppler spread and coherence time"}
+{"id": "p10", "question": "What changes in the signal statistics when there is a clear direct path to the antenna?", "doc": "multipath-fading", "section": "Rayleigh and Rician distributions"}
+{"id": "p11", "question": "Why do echoes from buildings blur consecutive symbols together?", "doc": "multipath-fading", "section": "Delay spread and coherence bandwidth"}
+{"id": "p12", "question": "What is the theoretical maximum throughput of a 20 MHz link with good signal quality?", "doc": "channel-capacity", "section": "AWGN channel and the Shannon-Hartley formula"}
+{"id": "p13", "question": "If a link flips every bit at random half of the time, how much data can it carry?", "doc": "channel-capacity", "section": "Binary symmetric channel"}
+{"id": "p14", "question": "How far apart must valid messages be so that the receiver can fix two wrong bits?", "doc": "channel-coding", "section": "Minimum distance and error capability"}
+{"id": "p15", "question": "Which error-correcting schemes replaced turbo coding in the latest mobile generation?", "doc": "channel-coding", "section": "Modern codes in mobile networks"}
+{"id": "p16", "question": "How do mobile networks combine error correction with resending failed packets?", "doc": "arq-harq", "section": "Hybrid ARQ"}
+{"id": "p17", "question": "Why does waiting for each confirmation waste most of the time on very long links?", "doc": "arq-harq", "section": "Stop-and-wait"}
+{"id": "p18", "question": "How does a programmable switch learn what to do with traffic it has never seen before?", "doc": "sdn", "section": "OpenFlow and flow tables"}
+{"id": "p19", "question": "How can a retail chain connect its shops using ordinary internet lines instead of expensive leased circuits?", "doc": "sdn", "section": "SD-WAN"}
+{"id": "p20", "question": "How does a carrier keep the routing tables of different corporate clients isolated?", "doc": "mpls-vpn", "section": "BGP/MPLS Layer-3 VPN"}
+{"id": "p21", "question": "How can offices in different cities behave as if they were plugged into the same Ethernet switch?", "doc": "mpls-vpn", "section": "VPLS and Layer-2 VPNs"}
+{"id": "p22", "question": "Which traffic class should phone calls get so they are not delayed by downloads?", "doc": "qos", "section": "Per-hop behaviours"}
+{"id": "p23", "question": "What happens to packets that exceed the contracted rate at the network edge?", "doc": "qos", "section": "Policing and shaping"}
+{"id": "p24", "question": "Why does a Netflix-style video suddenly get blurrier when the connection slows down?", "doc": "video-streaming", "section": "Adaptive bitrate streaming"}
+{"id": "p25", "question": "Which compression standard is royalty free and newer than the one used for most 4K content?", "doc": "video-streaming", "section": "Codec generations"}
