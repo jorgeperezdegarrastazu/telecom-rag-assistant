@@ -1,0 +1,7 @@
+.git
+.cache
+.models
+.venv
+**/__pycache__
+results
+tests
