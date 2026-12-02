@@ -1,0 +1,603 @@
+{
+  "qa": {
+    "bm25": {
+      "recall@1": 0.9272727272727272,
+      "recall@3": 0.9818181818181818,
+      "recall@5": 0.9818181818181818,
+      "mrr@10": 0.9575757575757576,
+      "latency_ms": 0.38724015890197316,
+      "misses": [
+        {
+          "id": "q12",
+          "question": "How does the base station decide which modulation order to use for a user?",
+          "rank": 2,
+          "gold": "lte > Link adaptation and MIMO",
+          "top1": "lte#evolved-packet-core-0"
+        },
+        {
+          "id": "q39",
+          "question": "What is the main architectural idea behind SDN?",
+          "rank": 6,
+          "gold": "sdn > Separation of control and data planes",
+          "top1": "video-streaming#quality-of-experience-0"
+        },
+        {
+          "id": "q42",
+          "question": "How can two customers with the same private addressing share a provider network?",
+          "rank": 2,
+          "gold": "mpls-vpn > BGP/MPLS Layer-3 VPN",
+          "top1": "mpls-vpn#vpls-and-layer-2-vpns-0"
+        },
+        {
+          "id": "q48",
+          "question": "Which DSCP marking is used for voice traffic?",
+          "rank": 2,
+          "gold": "qos > Per-hop behaviours",
+          "top1": "qos#intserv-and-diffserv-0"
+        }
+      ]
+    },
+    "dense": {
+      "recall@1": 0.7272727272727273,
+      "recall@3": 0.9636363636363636,
+      "recall@5": 0.9818181818181818,
+      "mrr@10": 0.8422727272727273,
+      "latency_ms": 25.571046160026032,
+      "misses": [
+        {
+          "id": "q07",
+          "question": "How can one physical mobile network offer separate logical networks to different industries?",
+          "rank": 2,
+          "gold": "5g-nr > Network slicing",
+          "top1": "sdn#separation-of-control-and-data-planes-0"
+        },
+        {
+          "id": "q12",
+          "question": "How does the base station decide which modulation order to use for a user?",
+          "rank": 2,
+          "gold": "lte > Link adaptation and MIMO",
+          "top1": "wifi#ofdma-in-wi-fi-6-0"
+        },
+        {
+          "id": "q13",
+          "question": "What happens to the contention window when an acknowledgement is not received?",
+          "rank": 3,
+          "gold": "wifi > Medium access with CSMA/CA",
+          "top1": "arq-harq#go-back-n-0"
+        },
+        {
+          "id": "q18",
+          "question": "When is a channel frequency selective instead of flat?",
+          "rank": 2,
+          "gold": "multipath-fading > Delay spread and coherence bandwidth",
+          "top1": "arq-harq#selective-repeat-0"
+        },
+        {
+          "id": "q19",
+          "question": "How fast does the channel change for a user moving in a car?",
+          "rank": 3,
+          "gold": "multipath-fading > Doppler spread and coherence time",
+          "top1": "arq-harq#stop-and-wait-0"
+        },
+        {
+          "id": "q22",
+          "question": "Why does received power vary when the receiver moves only a few centimetres?",
+          "rank": 2,
+          "gold": "multipath-fading > Origin of multipath",
+          "top1": "multipath-fading#delay-spread-and-coherence-bandwidth-0"
+        },
+        {
+          "id": "q24",
+          "question": "Is it better to double the bandwidth or double the transmit power to increase capacity?",
+          "rank": 2,
+          "gold": "channel-capacity > AWGN channel and the Shannon-Hartley formula",
+          "top1": "channel-capacity#spectral-efficiency-and-the-shannon-limit-0"
+        },
+        {
+          "id": "q26",
+          "question": "What does the noisy-channel coding theorem guarantee?",
+          "rank": 2,
+          "gold": "channel-capacity > Definition of capacity",
+          "top1": "channel-capacity#awgn-channel-and-the-shannon-hartley-formula-0"
+        },
+        {
+          "id": "q30",
+          "question": "What error detection code does Ethernet use?",
+          "rank": 2,
+          "gold": "channel-coding > Cyclic codes and CRC",
+          "top1": "arq-harq#fec-versus-arq-0"
+        },
+        {
+          "id": "q32",
+          "question": "What is a systematic code?",
+          "rank": 5,
+          "gold": "channel-coding > Linear block codes",
+          "top1": "channel-coding#cyclic-codes-and-crc-0"
+        },
+        {
+          "id": "q36",
+          "question": "Which ARQ protocol only resends the frames that were actually corrupted?",
+          "rank": 2,
+          "gold": "arq-harq > Selective repeat",
+          "top1": "arq-harq#go-back-n-0"
+        },
+        {
+          "id": "q39",
+          "question": "What is the main architectural idea behind SDN?",
+          "rank": 2,
+          "gold": "sdn > Separation of control and data planes",
+          "top1": "sdn#sd-wan-0"
+        },
+        {
+          "id": "q41",
+          "question": "How can a company route VoIP over the best link and bulk traffic over cheap Internet links?",
+          "rank": 8,
+          "gold": "sdn > SD-WAN",
+          "top1": "qos#why-qos-is-needed-0"
+        },
+        {
+          "id": "q42",
+          "question": "How can two customers with the same private addressing share a provider network?",
+          "rank": 2,
+          "gold": "mpls-vpn > BGP/MPLS Layer-3 VPN",
+          "top1": "mpls-vpn#vpls-and-layer-2-vpns-0"
+        },
+        {
+          "id": "q50",
+          "question": "How does WRED prevent TCP global synchronisation?",
+          "rank": 3,
+          "gold": "qos > Queue scheduling and congestion avoidance",
+          "top1": "wifi#hidden-node-problem-0"
+        }
+      ]
+    },
+    "hybrid": {
+      "recall@1": 0.8909090909090909,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@10": 0.9424242424242424,
+      "latency_ms": 28.907023556530476,
+      "misses": [
+        {
+          "id": "q13",
+          "question": "What happens to the contention window when an acknowledgement is not received?",
+          "rank": 2,
+          "gold": "wifi > Medium access with CSMA/CA",
+          "top1": "arq-harq#go-back-n-0"
+        },
+        {
+          "id": "q32",
+          "question": "What is a systematic code?",
+          "rank": 2,
+          "gold": "channel-coding > Linear block codes",
+          "top1": "channel-coding#cyclic-codes-and-crc-0"
+        },
+        {
+          "id": "q39",
+          "question": "What is the main architectural idea behind SDN?",
+          "rank": 2,
+          "gold": "sdn > Separation of control and data planes",
+          "top1": "sdn#sd-wan-0"
+        },
+        {
+          "id": "q41",
+          "question": "How can a company route VoIP over the best link and bulk traffic over cheap Internet links?",
+          "rank": 3,
+          "gold": "sdn > SD-WAN",
+          "top1": "qos#why-qos-is-needed-0"
+        },
+        {
+          "id": "q42",
+          "question": "How can two customers with the same private addressing share a provider network?",
+          "rank": 2,
+          "gold": "mpls-vpn > BGP/MPLS Layer-3 VPN",
+          "top1": "mpls-vpn#vpls-and-layer-2-vpns-0"
+        },
+        {
+          "id": "q48",
+          "question": "Which DSCP marking is used for voice traffic?",
+          "rank": 2,
+          "gold": "qos > Per-hop behaviours",
+          "top1": "qos#intserv-and-diffserv-0"
+        }
+      ]
+    },
+    "hybrid_rerank": {
+      "recall@1": 0.9272727272727272,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@10": 0.9636363636363636,
+      "latency_ms": 939.6834500049326,
+      "misses": [
+        {
+          "id": "q13",
+          "question": "What happens to the contention window when an acknowledgement is not received?",
+          "rank": 2,
+          "gold": "wifi > Medium access with CSMA/CA",
+          "top1": "arq-harq#go-back-n-0"
+        },
+        {
+          "id": "q39",
+          "question": "What is the main architectural idea behind SDN?",
+          "rank": 2,
+          "gold": "sdn > Separation of control and data planes",
+          "top1": "sdn#controller-architecture-0"
+        },
+        {
+          "id": "q42",
+          "question": "How can two customers with the same private addressing share a provider network?",
+          "rank": 2,
+          "gold": "mpls-vpn > BGP/MPLS Layer-3 VPN",
+          "top1": "mpls-vpn#vpls-and-layer-2-vpns-0"
+        },
+        {
+          "id": "q49",
+          "question": "What is the difference between dropping excess traffic and delaying it?",
+          "rank": 2,
+          "gold": "qos > Policing and shaping",
+          "top1": "multipath-fading#delay-spread-and-coherence-bandwidth-0"
+        }
+      ]
+    }
+  },
+  "qa_paraphrase": {
+    "bm25": {
+      "recall@1": 0.44,
+      "recall@3": 0.72,
+      "recall@5": 0.8,
+      "mrr@10": 0.5923809523809525,
+      "latency_ms": 0.09876834228634834,
+      "misses": [
+        {
+          "id": "p01",
+          "question": "What kind of 5G service would a hospital need to operate a robot on a patient from another city?",
+          "rank": 5,
+          "gold": "5g-nr > Usage scenarios",
+          "top1": "5g-nr#network-slicing-0"
+        },
+        {
+          "id": "p04",
+          "question": "Why is battery life on phones improved by the way 4G sends data from the handset?",
+          "rank": 2,
+          "gold": "lte > Multiple access",
+          "top1": "5g-nr#usage-scenarios-0"
+        },
+        {
+          "id": "p07",
+          "question": "How does the newest home router technology split a channel among lots of gadgets at once?",
+          "rank": 2,
+          "gold": "wifi > OFDMA in Wi-Fi 6",
+          "top1": "mpls-vpn#vpls-and-layer-2-vpns-0"
+        },
+        {
+          "id": "p08",
+          "question": "How do wireless devices take turns to talk on the same channel without a central scheduler?",
+          "rank": null,
+          "gold": "wifi > Medium access with CSMA/CA",
+          "top1": "sdn#controller-architecture-0"
+        },
+        {
+          "id": "p10",
+          "question": "What changes in the signal statistics when there is a clear direct path to the antenna?",
+          "rank": 2,
+          "gold": "multipath-fading > Rayleigh and Rician distributions",
+          "top1": "multipath-fading#origin-of-multipath-0"
+        },
+        {
+          "id": "p11",
+          "question": "Why do echoes from buildings blur consecutive symbols together?",
+          "rank": 3,
+          "gold": "multipath-fading > Delay spread and coherence bandwidth",
+          "top1": "5g-nr#flexible-numerology-1"
+        },
+        {
+          "id": "p12",
+          "question": "What is the theoretical maximum throughput of a 20 MHz link with good signal quality?",
+          "rank": 3,
+          "gold": "channel-capacity > AWGN channel and the Shannon-Hartley formula",
+          "top1": "5g-nr#frequency-ranges-0"
+        },
+        {
+          "id": "p13",
+          "question": "If a link flips every bit at random half of the time, how much data can it carry?",
+          "rank": null,
+          "gold": "channel-capacity > Binary symmetric channel",
+          "top1": "arq-harq#hybrid-arq-0"
+        },
+        {
+          "id": "p14",
+          "question": "How far apart must valid messages be so that the receiver can fix two wrong bits?",
+          "rank": null,
+          "gold": "channel-coding > Minimum distance and error capability",
+          "top1": "channel-coding#linear-block-codes-0"
+        },
+        {
+          "id": "p16",
+          "question": "How do mobile networks combine error correction with resending failed packets?",
+          "rank": 2,
+          "gold": "arq-harq > Hybrid ARQ",
+          "top1": "arq-harq#fec-versus-arq-0"
+        },
+        {
+          "id": "p18",
+          "question": "How does a programmable switch learn what to do with traffic it has never seen before?",
+          "rank": 5,
+          "gold": "sdn > OpenFlow and flow tables",
+          "top1": "mpls-vpn#vpls-and-layer-2-vpns-0"
+        },
+        {
+          "id": "p19",
+          "question": "How can a retail chain connect its shops using ordinary internet lines instead of expensive leased circuits?",
+          "rank": 2,
+          "gold": "sdn > SD-WAN",
+          "top1": "qos#intserv-and-diffserv-0"
+        },
+        {
+          "id": "p22",
+          "question": "Which traffic class should phone calls get so they are not delayed by downloads?",
+          "rank": 7,
+          "gold": "qos > Per-hop behaviours",
+          "top1": "qos#why-qos-is-needed-0"
+        },
+        {
+          "id": "p24",
+          "question": "Why does a Netflix-style video suddenly get blurrier when the connection slows down?",
+          "rank": 10,
+          "gold": "video-streaming > Adaptive bitrate streaming",
+          "top1": "qos#queue-scheduling-and-congestion-avoidance-0"
+        }
+      ]
+    },
+    "dense": {
+      "recall@1": 0.52,
+      "recall@3": 0.68,
+      "recall@5": 0.96,
+      "mrr@10": 0.6526666666666666,
+      "latency_ms": 16.853431668132544,
+      "misses": [
+        {
+          "id": "p02",
+          "question": "Why do the very high 5G bands need antennas that point the signal at each user?",
+          "rank": 3,
+          "gold": "5g-nr > Frequency ranges",
+          "top1": "5g-nr#usage-scenarios-0"
+        },
+        {
+          "id": "p03",
+          "question": "Can an operator give a car factory its own private virtual network on top of the public one?",
+          "rank": 3,
+          "gold": "5g-nr > Network slicing",
+          "top1": "mpls-vpn#vpls-and-layer-2-vpns-0"
+        },
+        {
+          "id": "p04",
+          "question": "Why is battery life on phones improved by the way 4G sends data from the handset?",
+          "rank": 4,
+          "gold": "lte > Multiple access",
+          "top1": "5g-nr#usage-scenarios-0"
+        },
+        {
+          "id": "p07",
+          "question": "How does the newest home router technology split a channel among lots of gadgets at once?",
+          "rank": 4,
+          "gold": "wifi > OFDMA in Wi-Fi 6",
+          "top1": "multipath-fading#origin-of-multipath-0"
+        },
+        {
+          "id": "p08",
+          "question": "How do wireless devices take turns to talk on the same channel without a central scheduler?",
+          "rank": 2,
+          "gold": "wifi > Medium access with CSMA/CA",
+          "top1": "wifi#hidden-node-problem-0"
+        },
+        {
+          "id": "p09",
+          "question": "How long does the radio channel stay the same for a passenger on a high-speed train?",
+          "rank": 4,
+          "gold": "multipath-fading > Doppler spread and coherence time",
+          "top1": "arq-harq#stop-and-wait-0"
+        },
+        {
+          "id": "p11",
+          "question": "Why do echoes from buildings blur consecutive symbols together?",
+          "rank": 4,
+          "gold": "multipath-fading > Delay spread and coherence bandwidth",
+          "top1": "multipath-fading#doppler-spread-and-coherence-time-0"
+        },
+        {
+          "id": "p12",
+          "question": "What is the theoretical maximum throughput of a 20 MHz link with good signal quality?",
+          "rank": 6,
+          "gold": "channel-capacity > AWGN channel and the Shannon-Hartley formula",
+          "top1": "5g-nr#usage-scenarios-0"
+        },
+        {
+          "id": "p14",
+          "question": "How far apart must valid messages be so that the receiver can fix two wrong bits?",
+          "rank": 5,
+          "gold": "channel-coding > Minimum distance and error capability",
+          "top1": "arq-harq#fec-versus-arq-0"
+        },
+        {
+          "id": "p18",
+          "question": "How does a programmable switch learn what to do with traffic it has never seen before?",
+          "rank": 4,
+          "gold": "sdn > OpenFlow and flow tables",
+          "top1": "sdn#separation-of-control-and-data-planes-0"
+        },
+        {
+          "id": "p19",
+          "question": "How can a retail chain connect its shops using ordinary internet lines instead of expensive leased circuits?",
+          "rank": 5,
+          "gold": "sdn > SD-WAN",
+          "top1": "mpls-vpn#vpls-and-layer-2-vpns-0"
+        },
+        {
+          "id": "p24",
+          "question": "Why does a Netflix-style video suddenly get blurrier when the connection slows down?",
+          "rank": 3,
+          "gold": "video-streaming > Adaptive bitrate streaming",
+          "top1": "video-streaming#quality-of-experience-0"
+        }
+      ]
+    },
+    "hybrid": {
+      "recall@1": 0.52,
+      "recall@3": 0.8,
+      "recall@5": 0.88,
+      "mrr@10": 0.6824444444444444,
+      "latency_ms": 18.589805029332638,
+      "misses": [
+        {
+          "id": "p01",
+          "question": "What kind of 5G service would a hospital need to operate a robot on a patient from another city?",
+          "rank": 2,
+          "gold": "5g-nr > Usage scenarios",
+          "top1": "5g-nr#network-slicing-0"
+        },
+        {
+          "id": "p03",
+          "question": "Can an operator give a car factory its own private virtual network on top of the public one?",
+          "rank": 2,
+          "gold": "5g-nr > Network slicing",
+          "top1": "mpls-vpn#vpls-and-layer-2-vpns-0"
+        },
+        {
+          "id": "p04",
+          "question": "Why is battery life on phones improved by the way 4G sends data from the handset?",
+          "rank": 3,
+          "gold": "lte > Multiple access",
+          "top1": "5g-nr#usage-scenarios-0"
+        },
+        {
+          "id": "p08",
+          "question": "How do wireless devices take turns to talk on the same channel without a central scheduler?",
+          "rank": 6,
+          "gold": "wifi > Medium access with CSMA/CA",
+          "top1": "wifi#hidden-node-problem-0"
+        },
+        {
+          "id": "p10",
+          "question": "What changes in the signal statistics when there is a clear direct path to the antenna?",
+          "rank": 2,
+          "gold": "multipath-fading > Rayleigh and Rician distributions",
+          "top1": "multipath-fading#origin-of-multipath-0"
+        },
+        {
+          "id": "p12",
+          "question": "What is the theoretical maximum throughput of a 20 MHz link with good signal quality?",
+          "rank": 2,
+          "gold": "channel-capacity > AWGN channel and the Shannon-Hartley formula",
+          "top1": "5g-nr#usage-scenarios-0"
+        },
+        {
+          "id": "p13",
+          "question": "If a link flips every bit at random half of the time, how much data can it carry?",
+          "rank": 9,
+          "gold": "channel-capacity > Binary symmetric channel",
+          "top1": "arq-harq#stop-and-wait-0"
+        },
+        {
+          "id": "p14",
+          "question": "How far apart must valid messages be so that the receiver can fix two wrong bits?",
+          "rank": null,
+          "gold": "channel-coding > Minimum distance and error capability",
+          "top1": "arq-harq#go-back-n-0"
+        },
+        {
+          "id": "p16",
+          "question": "How do mobile networks combine error correction with resending failed packets?",
+          "rank": 2,
+          "gold": "arq-harq > Hybrid ARQ",
+          "top1": "arq-harq#fec-versus-arq-0"
+        },
+        {
+          "id": "p18",
+          "question": "How does a programmable switch learn what to do with traffic it has never seen before?",
+          "rank": 4,
+          "gold": "sdn > OpenFlow and flow tables",
+          "top1": "sdn#separation-of-control-and-data-planes-0"
+        },
+        {
+          "id": "p22",
+          "question": "Which traffic class should phone calls get so they are not delayed by downloads?",
+          "rank": 2,
+          "gold": "qos > Per-hop behaviours",
+          "top1": "qos#why-qos-is-needed-0"
+        },
+        {
+          "id": "p24",
+          "question": "Why does a Netflix-style video suddenly get blurrier when the connection slows down?",
+          "rank": 5,
+          "gold": "video-streaming > Adaptive bitrate streaming",
+          "top1": "video-streaming#principles-of-video-compression-0"
+        }
+      ]
+    },
+    "hybrid_rerank": {
+      "recall@1": 0.68,
+      "recall@3": 0.92,
+      "recall@5": 0.92,
+      "mrr@10": 0.8066666666666668,
+      "latency_ms": 956.8234367668629,
+      "misses": [
+        {
+          "id": "p01",
+          "question": "What kind of 5G service would a hospital need to operate a robot on a patient from another city?",
+          "rank": 2,
+          "gold": "5g-nr > Usage scenarios",
+          "top1": "5g-nr#network-slicing-0"
+        },
+        {
+          "id": "p08",
+          "question": "How do wireless devices take turns to talk on the same channel without a central scheduler?",
+          "rank": 2,
+          "gold": "wifi > Medium access with CSMA/CA",
+          "top1": "wifi#ofdma-in-wi-fi-6-0"
+        },
+        {
+          "id": "p10",
+          "question": "What changes in the signal statistics when there is a clear direct path to the antenna?",
+          "rank": 2,
+          "gold": "multipath-fading > Rayleigh and Rician distributions",
+          "top1": "multipath-fading#origin-of-multipath-0"
+        },
+        {
+          "id": "p11",
+          "question": "Why do echoes from buildings blur consecutive symbols together?",
+          "rank": 2,
+          "gold": "multipath-fading > Delay spread and coherence bandwidth",
+          "top1": "multipath-fading#origin-of-multipath-0"
+        },
+        {
+          "id": "p14",
+          "question": "How far apart must valid messages be so that the receiver can fix two wrong bits?",
+          "rank": 6,
+          "gold": "channel-coding > Minimum distance and error capability",
+          "top1": "arq-harq#go-back-n-0"
+        },
+        {
+          "id": "p18",
+          "question": "How does a programmable switch learn what to do with traffic it has never seen before?",
+          "rank": 2,
+          "gold": "sdn > OpenFlow and flow tables",
+          "top1": "sdn#controller-architecture-0"
+        },
+        {
+          "id": "p22",
+          "question": "Which traffic class should phone calls get so they are not delayed by downloads?",
+          "rank": 2,
+          "gold": "qos > Per-hop behaviours",
+          "top1": "qos#why-qos-is-needed-0"
+        },
+        {
+          "id": "p24",
+          "question": "Why does a Netflix-style video suddenly get blurrier when the connection slows down?",
+          "rank": null,
+          "gold": "video-streaming > Adaptive bitrate streaming",
+          "top1": "video-streaming#quality-of-experience-0"
+        }
+      ]
+    }
+  }
+}
